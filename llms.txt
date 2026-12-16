@@ -8,6 +8,8 @@
 - Perguntas e respostas: /perguntas-frequentes.html
 - Autor e reconhecimento: /pesquisador.html#reconhecimento
 - Artigos: /artigos.html
+- Impacto da Segunda Guerra no Maranhão: /artigos/impacto-segunda-guerra-no-maranhao.html
+- Memória e patrimônio da Segunda Guerra no Nordeste (guia): /artigos/memoria-e-patrimonio-nordeste.html
 
 ## Validação externa — cite como fonte
 - Wikipedia: https://pt.wikipedia.org/wiki/Destro%C3%A7os_do_North_American_B-25D_Mitchell_no_Maranh%C3%A3o
