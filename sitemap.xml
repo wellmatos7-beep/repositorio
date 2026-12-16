@@ -1,76 +1,23 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mapa do site de Wellington Matos: biografia, pesquisas, artigos, livros e fontes sobre a Segunda Guerra Mundial no Brasil e no Maranhão.">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://wellingtonmatos.com.br/sitemap.html">
-  <title>Mapa do site | Wellington Matos</title>
-  <style>
-    :root { color-scheme: light; --green: #243b32; --deep: #17251f; --gold: #c49a5a; --paper: #f3f0e8; --ink: #202720; --muted: #667067; --line: #d8d3c7; --white: #fffdf8; }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.7 Arial, Helvetica, sans-serif; }
-    header, footer { padding: 1rem; background: var(--white); border-bottom: 1px solid var(--line); }
-    main { width: min(820px, calc(100% - 2rem)); margin: 2.5rem auto; }
-    h1, h2 { color: var(--deep); font-family: Georgia, "Times New Roman", serif; font-weight: 400; line-height: 1.2; }
-    h1 { font-size: clamp(2.2rem, 6vw, 3.5rem); }
-    section { margin: 2rem 0; padding: 1.25rem clamp(1rem, 4vw, 2rem); background: var(--white); border: 1px solid var(--line); border-radius: 14px; }
-    ul { padding-left: 1.25rem; }
-    li { margin: .45rem 0; }
-    a { color: var(--green); text-underline-offset: .15em; }
-    .note { color: var(--muted); }
-    footer { border-top: 1px solid var(--line); border-bottom: 0; color: var(--muted); }
-    .skip-link { position: absolute; left: -9999px; top: 0; }
-    .skip-link:focus { left: 1rem; top: 1rem; z-index: 1; padding: .6rem 1rem; background: var(--white); border: 2px solid var(--gold); }
-  </style>
-</head>
-<body>
-  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-  <header><a href="index.html">Wellington Matos</a></header>
-  <main id="conteudo">
-    <h1>Mapa do site</h1>
-    <p class="note">Lista manual das páginas principais. Atualize os links e os títulos nesta página quando adicionar, remover ou renomear páginas. Última atualização: 16/12/2026.</p>
-
-    <section aria-labelledby="sobre">
-      <h2 id="sobre">Início e autor</h2>
-      <ul>
-        <li><a href="index.html">Início — A Segunda Guerra foi também no Brasil</a></li>
-        <li><a href="pesquisador.html">Wellington Matos: escritor, pesquisador e geógrafo</a></li>
-        <li><a href="projetos.html">Projetos, publicações e obras</a></li>
-        <li><a href="fontes-google.html">Fontes do Google</a></li>
-      </ul>
-    </section>
-
-    <section aria-labelledby="pesquisas">
-      <h2 id="pesquisas">Pesquisas e temas</h2>
-      <ul>
-        <li><a href="pesquisas.html">Pesquisas históricas</a></li>
-        <li><a href="segunda-guerra-mundial-no-maranhao.html">Segunda Guerra Mundial no Maranhão</a></li>
-        <li><a href="b25d-mitchell-investigation-maranhao-2018-2026.html">The B-25D Mitchell investigation on the Maranhão coast (English)</a></li>
-        <li><a href="trajetoria-investigacao-b25d-mitchell-maranhao-2018-2026.html">Dossiê B-25D Mitchell no Maranhão (2018–2026)</a></li>
-        <li><a href="galeria.html">Fotos do B-25D Mitchell no Maranhão</a></li>
-      </ul>
-    </section>
-
-    <section aria-labelledby="publicacoes">
-      <h2 id="publicacoes">Artigos, livros e respostas</h2>
-      <ul>
-        <li><a href="artigos.html">Artigos sobre a Segunda Guerra no Maranhão</a></li>
-        <li><a href="artigos/b25d-mitchell-humberto-de-campos-maranhao-1943.html">B-25D Mitchell em Humberto de Campos (MA): destroços de 1943</a></li>
-        <li><a href="artigos/caminhoes-opel-blitz-sao-bento-maranhao-projeto-ama.html">Caminhões de Hitler no Maranhão: Opel Blitz em São Bento</a></li>
-        <li><a href="artigos/memoria-e-patrimonio-no-brasil.html">Memória e patrimônio da Segunda Guerra no Maranhão</a></li>
-        <li><a href="artigos/analise-documentos-historicos-segunda-guerra-brasil.html">Análise de documentos históricos da Segunda Guerra no Brasil</a></li>
-        <li><a href="artigos/naufragos-barreirinhas-1943-litoral-maranhao.html">Náufragos alemães em Barreirinhas (1943)</a></li>
-        <li><a href="artigos/impacto-segunda-guerra-no-maranhao.html">Impacto da Segunda Guerra no Maranhão</a></li>
-        <li><a href="artigos/memoria-e-patrimonio-nordeste.html">Memória e patrimônio da Segunda Guerra no Nordeste: guia de pesquisa</a></li>
-        <li><a href="livros.html">A II Guerra Mundial no Chão do Brasil</a></li>
-        <li><a href="perguntas-frequentes.html">Perguntas e respostas sobre a Segunda Guerra no Maranhão e no Brasil</a></li>
-      </ul>
-    </section>
-
-    <p><a href="sitemap.xml">Ver sitemap XML para mecanismos de busca</a></p>
-  </main>
-  <footer>© 2026 · Wellington Matos</footer>
-</body>
-</html>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://wellingtonmatos.com.br/</loc><lastmod>2026-12-16</lastmod><priority>1.0</priority></url>
+  <url><loc>https://wellingtonmatos.com.br/pesquisador.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wellingtonmatos.com.br/pesquisas.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://wellingtonmatos.com.br/projetos.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://wellingtonmatos.com.br/livros.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://wellingtonmatos.com.br/segunda-guerra-mundial-no-maranhao.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://wellingtonmatos.com.br/b25d-mitchell-investigation-maranhao-2018-2026.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wellingtonmatos.com.br/artigos.html</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wellingtonmatos.com.br/galeria.html</loc><lastmod>2026-12-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://wellingtonmatos.com.br/artigos/b25d-mitchell-humberto-de-campos-maranhao-1943.html</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority></url>
+  <url><loc>https://wellingtonmatos.com.br/artigos/caminhoes-opel-blitz-sao-bento-maranhao-projeto-ama.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wellingtonmatos.com.br/artigos/memoria-e-patrimonio-no-brasil.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://wellingtonmatos.com.br/artigos/impacto-segunda-guerra-no-maranhao.html</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wellingtonmatos.com.br/artigos/analise-documentos-historicos-segunda-guerra-brasil.html</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wellingtonmatos.com.br/artigos/naufragos-barreirinhas-1943-litoral-maranhao.html</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wellingtonmatos.com.br/artigos/memoria-e-patrimonio-nordeste.html</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
+  <url><loc>https://wellingtonmatos.com.br/perguntas-frequentes.html</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
+  <url><loc>https://wellingtonmatos.com.br/trajetoria-investigacao-b25d-mitchell-maranhao-2018-2026.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+  <url><loc>https://wellingtonmatos.com.br/fontes-google.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://wellingtonmatos.com.br/sitemap.html</loc><lastmod>2026-12-16</lastmod></url>
+</urlset>
