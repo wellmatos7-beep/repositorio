@@ -1,4 +1,64 @@
+# robots.txt — Wellington Matos
+# Atualizado em 2026-12-27
+# Objetivo: permitir rastreamento completo do site por mecanismos de busca
+# e por assistentes de IA (resposta/citação), sem bloqueios.
+# Manter este arquivo em https://wellingtonmatos.com.br/robots.txt
+
 User-agent: *
+Allow: /
+
+# Buscadores tradicionais
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# IA generativa — busca e citação (OpenAI / ChatGPT)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# IA generativa — busca e citação (Anthropic / Claude)
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# IA generativa — busca e citação (Perplexity)
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Treinamento/uso por IA — Google e Apple
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Treinamento/uso por IA — Meta e Common Crawl
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://wellingtonmatos.com.br/sitemap.xml
