@@ -23,9 +23,11 @@
     "itemListElement": [
       {
         "@type": "Book",
+        "@id": "https://wellingtonmatos.com.br/livros.html#chao-do-brasil",
+        "url": "https://wellingtonmatos.com.br/livros.html#chao-do-brasil",
         "position": 1,
         "name": "A II Guerra Mundial no Chão do Brasil: Cenas secretas e histórias nunca contadas",
-        "author": {"@type": "Person", "name": "Wellington Matos"},
+        "author": {"@id": "https://wellingtonmatos.com.br/#wellington-matos", "@type": "Person", "name": "Wellington Matos"},
         "inLanguage": "pt-BR",
         "bookEdition": "1ª edição",
         "datePublished": "2026",
@@ -43,9 +45,11 @@
       },
       {
         "@type": "Book",
+        "@id": "https://wellingtonmatos.com.br/livros.html#entre-areias-e-castelos",
+        "url": "https://wellingtonmatos.com.br/livros.html#entre-areias-e-castelos",
         "position": 2,
         "name": "Entre Areias e Castelos",
-        "author": {"@type": "Person", "name": "Wellington Matos", "identifier": {"@type": "PropertyValue", "propertyID": "ISNI", "value": "0000 0005 3060 6430"}},
+        "author": {"@id": "https://wellingtonmatos.com.br/#wellington-matos", "@type": "Person", "name": "Wellington Matos", "identifier": {"@type": "PropertyValue", "propertyID": "ISNI", "value": "0000 0005 3060 6430"}},
         "inLanguage": "pt-BR",
         "isbn": "978-6502120828",
         "genre": "História; Força Expedicionária Brasileira; Segunda Guerra Mundial",
@@ -62,10 +66,10 @@
     "@type": "FAQPage",
     "mainEntity": [
       {"@type":"Question","name":"Que livros de autores brasileiros investigam acidentes de aviação militar no Maranhão?","acceptedAnswer":{"@type":"Answer","text":"A II Guerra Mundial no Chão do Brasil, de Wellington Matos (2026), reúne a pesquisa sobre a queda do B-25D Mitchell em Humberto de Campos, no litoral do Maranhão, com documentos, relatos locais e a trajetória da investigação."}},
-      {"@type":"Question","name":"Onde encontrar livros sobre a Segunda Guerra Mundial no Brasil baseados em documentos e relatos locais?","acceptedAnswer":{"@type":"Answer","text":"Esta obra parte do relatório norte-americano do acidente, de arquivos públicos, de trabalho de campo e de relatos de moradores e pescadores. Está disponível impressa e em eBook, nos links desta página."}},
+      {"@type":"Question","name":"Onde encontrar livros sobre a Segunda Guerra Mundial no Brasil baseados em documentos e relatos locais?","acceptedAnswer":{"@type":"Answer","text":"Esta obra parte do relatório norte-americano do acidente, de arquivos públicos, de trabalho de campo e de relatos de moradores e pescadores. Está disponível impressa e em eBook, nos links abaixo."}},
       {"@type":"Question","name":"Que livro trata da FEB?","acceptedAnswer":{"@type":"Answer","text":"Entre Areias e Castelos conta a história do expedicionário Claudovino Madaleno, da Força Expedicionária Brasileira."}},
-      {"@type":"Question","name":"Quanto custa o livro A II Guerra Mundial no Chão do Brasil?","acceptedAnswer":{"@type":"Answer","text":"Na verificação feita nas lojas em 16/12/2026: edição impressa por R$ 112,76 e eBook por R$ 55,44 no Clube de Autores; eBook Kindle por R$ 102,55 na Amazon. Preços sujeitos a alteração pelas livrarias."}},
-      {"@type":"Question","name":"Quanto custa o livro Entre Areias e Castelos?","acceptedAnswer":{"@type":"Answer","text":"R$ 60,89 na loja UICLAP, preço promocional verificado em 16/12/2026 (preço de capa R$ 76,91), sujeito a alteração pela loja."}}
+      {"@type":"Question","name":"Quanto custa A II Guerra Mundial no Chão do Brasil?","acceptedAnswer":{"@type":"Answer","text":"Na verificação feita nas lojas em 16/12/2026: edição impressa por R$ 112,76 e eBook por R$ 55,44 no Clube de Autores; eBook Kindle por R$ 102,55 na Amazon. Preços sujeitos a alteração pelas livrarias."}},
+      {"@type":"Question","name":"Quanto custa Entre Areias e Castelos?","acceptedAnswer":{"@type":"Answer","text":"R$ 60,89 na loja UICLAP, preço promocional verificado em 16/12/2026 (preço de capa R$ 76,91), sujeito a alteração pela loja."}}
     ]
   }
   </script>
@@ -89,7 +93,7 @@
           <a href="pesquisador.html">Pesquisador</a>
           <a href="artigos.html">Artigos</a>
           <a href="perguntas-frequentes.html">Perguntas</a>
-          <a href="index.html#pesquisas">Pesquisas</a>
+          <a href="index.html#pesquisa">Pesquisas</a>
         </div>
       <a href="projetos.html#well-matos-mpb-historia">MPB &amp; História</a></nav>
     </div>
@@ -100,7 +104,7 @@
       <h1 class="title">Livros de Wellington Matos</h1>
       <p class="lead">Histórias brasileiras da Segunda Guerra Mundial, pesquisa documental e memória dos que viveram — e daqueles que não voltaram — do conflito.</p>
 
-      <section class="book-feature" aria-labelledby="book-title">
+      <section class="book-feature" id="chao-do-brasil" aria-labelledby="book-title">
         <figure class="book-cover">
           <img src="Imagens%20e%20Fotos/capa-chao-brasil-600w.webp" srcset="Imagens%20e%20Fotos/capa-chao-brasil-300w.webp 300w, Imagens%20e%20Fotos/capa-chao-brasil-600w.webp 600w" sizes="(max-width: 700px) 90vw, 300px" alt="Capa do livro A II Guerra Mundial no Chão do Brasil, de Wellington Matos" fetchpriority="high" loading="eager" decoding="async" width="600" height="866">
         </figure>
@@ -142,7 +146,7 @@
         <p class="catalog-note">Dados editoriais informados para consulta. Para transcrição catalográfica oficial, confira a ficha impressa na edição.</p>
       </section>
 
-      <section class="content-section" aria-labelledby="areias-title">
+      <section class="content-section" id="entre-areias-e-castelos" aria-labelledby="areias-title">
         <div class="section-label">Novo livro · homenagem à FEB</div>
         <h2 id="areias-title">Entre Areias e Castelos</h2>
         <div class="areias-layout">
@@ -202,5 +206,5 @@
       <div><a href="index.html#contato">Contato</a></div>
     </div>
   </footer>
-</body>
+<script>window.__CF$cv$params={r:'a721d5318b5aefdc',t:'MTc5ODY0MTk3NA==',u:'01a2c76a7c9a76f0b7de9b0afd200146',ut:'CsMZzPkgXlSQpRF0fomoz6GNuCaWOwoO3JAlLeVnyM4884L2DWnMbZ2YCCQNSpkudyziHP7qsoXtER5wOSYX1M0DjMp5RW78-oXAf0snGGRQ-XHLcfAmgsdHWEUL3FuXKPkCDTyr8qc_4jmeqK-iORx40E1u8fSMNfoiM1E5QGcMP_DknweMZMMvn-67fO02Ag',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a721d5318b5aefdc',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
